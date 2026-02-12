@@ -1,0 +1,14 @@
+numpy
+pandas
+psutil
+pydantic
+aiomysql
+pyYAML
+pydantic-settings
+python-dotenv
+redis[hiredis]
+sqlalchemy
+sqlalchemy-utils
+websockets
+orjson
+pytz

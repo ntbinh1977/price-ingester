@@ -1,0 +1,17 @@
+# Stock Symbol Subscription List
+# One symbol per line
+# Lines starting with # are comments and will be ignored
+# Empty lines are ignored
+
+# Example symbols (update with your desired symbols)
+V
+AAPL
+MSFT
+GOOGL
+AMZN
+V
+EOG
+SPY
+TQQQ
+META
+UPS

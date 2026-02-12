@@ -1,0 +1,22 @@
+---
+mysql_connection:
+  host: 192.168.0.150
+  port: 3306
+  user: AutoTrade
+  password: ${MYSQL_DB_PWD}
+  database: TestOnline
+
+alpaca:
+  api_key: ${ALPACA_API_KEY}
+  api_secret: ${ALPACA_API_SECRET}
+  ws_url: wss://stream.data.alpaca.markets/v2/iex
+  alpaca_subscribe_symbols_file: ./config/subscribe_list.txt
+
+redis:
+  hosts:
+    - host: 192.168.0.132
+      port: 6379
+  mode: standalone
+  service_name: default
+  database: 0
+  password: ${REDIS_PASSWORD}
