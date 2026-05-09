@@ -6,7 +6,6 @@ and stores the data in Redis TimeSeries.
 
 import asyncio
 import logging
-import os
 import sys
 from pathlib import Path
 

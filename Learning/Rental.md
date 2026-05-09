@@ -42,6 +42,155 @@ Nhưng lên 5 căn → thấy mỗi tuần có chuyện:
 – Chuẩn bị để scale tiếp mà không sợ rối
 → Comment hoặc inbox Bảo Trần, mình gửi bạn mẫu template quản lý đơn giản – ai cũng dùng được 💡
 
+## CHECKLIST LỌC TENANT: HỎI GÌ – CẦN GIẤY GÌ?
+Chọn tenant không phải là chọn người “dễ thương”.
+Đó là chọn người:
+✔ Trả tiền đúng hạn
+✔ Giữ nhà tốt
+✔ Ở lâu dài
+✔ Không gây rắc rối pháp lý
+Dưới đây là checklist thực tế mình khuyên landlord nên áp dụng.
+⸻
+📋 PHẦN 1: NHỮNG CÂU HỎI NÊN HỎI
+💰 1️⃣ Thu nhập hàng tháng bao nhiêu?
+Nguyên tắc phổ biến:
+👉 Thu nhập ít nhất 2.5–3 lần tiền thuê
+Ví dụ:
+Tiền thuê $2,000
+→ Thu nhập nên từ $5,000–$6,000/tháng
+⸻
+📅 2️⃣ Hiện tại đang ở đâu? Vì sao chuyển?
+Câu hỏi này giúp bạn biết:
+ • Có đang bị evict không
+ • Có vấn đề với landlord cũ không
+ • Có chuyển chỗ quá thường xuyên không
+Nếu họ đổi chỗ mỗi 6 tháng
+→ cần hỏi kỹ.
+⸻
+👥 3️⃣ Bao nhiêu người sẽ ở trong nhà?
+Để:
+✔ Đúng với quy định occupancy
+✔ Tránh overcrowding
+✔ Tránh phát sinh người ở thêm sau này
+⸻
+🐶 4️⃣ Có nuôi pet không?
+Nếu có:
+ • Loại gì?
+ • Bao nhiêu con?
+ • Cân nặng?
+Pet ảnh hưởng tới insurance & hao mòn tài sản.
+⸻
+🚭 5️⃣ Có hút thuốc trong nhà không?
+Nên ghi rõ chính sách từ đầu.
+⸻
+📄 PHẦN 2: GIẤY TỜ NÊN YÊU CẦU
+🧾 1️⃣ Proof of Income
+Có thể là:
+✔ Pay stubs 2–3 tháng gần nhất
+✔ Bank statement
+✔ Tax return (nếu self-employed)
+⸻
+🏦 2️⃣ Credit Report
+Kiểm tra:
+ • Credit score
+ • Lịch sử thanh toán
+ • Nợ quá hạn
+ • Collection
+Credit không cần hoàn hảo.
+Nhưng phải có xu hướng ổn định.
+⸻
+👤 3️⃣ Background Check
+Bao gồm:
+✔ Criminal record
+✔ Eviction history
+Đây là bước rất quan trọng để bảo vệ tài sản.
+⸻
+📞 4️⃣ Reference từ landlord trước
+Hỏi landlord cũ:
+ • Có trả tiền đúng hạn không?
+ • Có làm hư hại tài sản không?
+ • Có cho thuê lại không nếu có cơ hội?
+Câu trả lời cuối rất quan trọng.
+⸻
+⚠️ NHỮNG DẤU HIỆU CẦN CẨN TRỌNG
+🚩 Muốn dọn vào gấp trong 1–2 ngày
+🚩 Không muốn cung cấp giấy tờ
+🚩 Thu nhập sát ngưỡng
+🚩 Giải thích quá nhiều về credit xấu
+🚩 Đề nghị trả tiền mặt để “khỏi kiểm tra”
+Đừng vì sợ nhà trống mà bỏ qua quy trình.
+⸻
+🎯 Nguyên tắc quan trọng nhất:
+Quy trình phải giống nhau cho mọi applicant.
+✔ Tránh thiên vị
+✔ Tránh rủi ro pháp lý (Fair Housing)
+✔ Bảo vệ chính bạn
+⸻
+💡 Sự thật:
+Nhà trống 1 tháng
+vẫn rẻ hơn chọn sai tenant 1 năm.
+Rental là kinh doanh dài hạn.
+Kỷ luật ngay từ đầu = nhẹ đầu về sau.
+
+## CÁCH BẢO VỆ MÌNH TRONG 10 NGÀY ĐẦU HỢP ĐỒNG
+Rất nhiều người nghĩ:
+“Ký xong rồi, giờ chỉ chờ closing.”
+Không.
+10 ngày đầu là giai đoạn quan trọng nhất để:
+✔ Kiểm tra rủi ro
+✔ Thương lượng
+✔ Và giữ quyền rút lui nếu cần
+🔍 1️⃣ Đặt lịch Inspection NGAY LẬP TỨC
+Đừng chờ tới ngày thứ 7–8 mới làm.
+Inspection cần đủ thời gian để:
+ • Nhận báo cáo
+ • Xem xét kỹ
+ • Lấy báo giá sửa chữa nếu cần
+ • Thương lượng với seller
+Nếu đợi sát deadline
+→ bạn tự thu hẹp quyền lựa chọn của mình.
+📊 2️⃣ Đọc kỹ báo cáo – đừng chỉ xem summary
+Nhiều buyer chỉ đọc phần “major issues”.
+Nhưng cần chú ý:
+ • Tuổi thọ roof
+ • Hệ thống điện cũ
+ • Dấu hiệu ẩm mốc
+ • Vấn đề thoát nước
+Có những thứ chưa phải “hỏng”
+nhưng có thể tốn tiền trong 1–2 năm tới.
+Hiểu sớm = thương lượng sớm.
+💰 3️⃣ Làm việc sát với lender
+Trong 10 ngày đầu:
+✔ Gửi đủ giấy tờ
+✔ Không mở thêm credit card
+✔ Không mua xe
+✔ Không thay đổi công việc
+Chỉ một thay đổi nhỏ trong tài chính
+có thể làm loan gặp vấn đề.
+🧾 4️⃣ Kiểm tra insurance & HOA (nếu có)
+Ở nhiều khu, insurance có thể cao hơn bạn nghĩ.
+Đừng đợi tới sát closing mới hỏi.
+Nếu chi phí thực tế cao hơn dự tính nhiều
+→ bạn vẫn còn thời gian điều chỉnh.
+⏳ 5️⃣ Ghi nhớ timeline contingency
+Bạn cần biết rõ:
+ • Inspection period hết ngày nào
+ • Financing deadline là khi nào
+ • Appraisal deadline ra sao
+Đặt nhắc lịch trước 2–3 ngày.
+Đừng để “quên” trở thành lý do mất deposit.
+🎯 10 ngày đầu không phải để lo lắng.
+Mà là để:
+✔ Kiểm tra mọi giả định
+✔ Xác nhận mọi con số
+✔ Và chắc chắn bạn đang đi đúng hướng
+Sau khi vượt qua giai đoạn này,
+deal sẽ nhẹ nhàng hơn rất nhiều.
+📩 Nếu bạn vừa ký hợp đồng và không chắc mình đã làm đủ chưa,
+Inbox Bảo Trần.
+Mình sẽ giúp bạn rà lại checklist 10 ngày đầu 
+để không bỏ sót điều gì quan trọng.
+
 ## CHECKLIST WALKTHROUGH NHÀ
 CÙNG TENANT TRƯỚC NGÀY MOVE-OUT – CHỦ ĐỘNG, MINH BẠCH, KHÔNG CĂNG
 📅 Gần đến ngày tenant trả nhà?
